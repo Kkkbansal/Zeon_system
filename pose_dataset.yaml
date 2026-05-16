@@ -1,0 +1,12 @@
+# YOLOv8 Pose Dataset -- Microcentrifuge Tube Orientation
+path: C:\Users\Kanika Bansal\Downloads\Zeon_2\pose_dataset
+
+train: images/train
+val:   images/val
+test:  images/test
+
+kpt_shape: [2, 3]   # 2 keypoints x (x, y, visibility)
+
+nc: 1
+names:
+  0: tube

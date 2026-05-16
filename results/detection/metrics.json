@@ -1,0 +1,51 @@
+{
+  "NOTE": "Use test_set metrics for reporting.",
+  "test_set": {
+    "split": "TEST SET  (held-out -- report these)",
+    "n_images": 7,
+    "true_positives": 33,
+    "false_positives": 0,
+    "false_negatives": 2,
+    "precision": 1.0,
+    "recall": 0.9429,
+    "f1_score": 0.9706,
+    "position_mae_px": 1.53,
+    "avg_iou_tp": 0.8291
+  },
+  "validation_set": {
+    "split": "VALIDATION SET",
+    "n_images": 7,
+    "true_positives": 36,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "position_mae_px": 1.28,
+    "avg_iou_tp": 0.8194
+  },
+  "train_set": {
+    "split": "TRAIN SET  (seen -- do not report)",
+    "n_images": 56,
+    "true_positives": 295,
+    "false_positives": 0,
+    "false_negatives": 5,
+    "precision": 1.0,
+    "recall": 0.9833,
+    "f1_score": 0.9916,
+    "position_mae_px": 1.39,
+    "avg_iou_tp": 0.8357
+  },
+  "all_70_images": {
+    "split": "ALL 70 IMAGES",
+    "n_images": 70,
+    "true_positives": 364,
+    "false_positives": 0,
+    "false_negatives": 7,
+    "precision": 1.0,
+    "recall": 0.9811,
+    "f1_score": 0.9905,
+    "position_mae_px": 1.39,
+    "avg_iou_tp": 0.8335
+  }
+}

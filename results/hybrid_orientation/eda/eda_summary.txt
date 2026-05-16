@@ -1,0 +1,34 @@
+============================================================
+  ORIENTATION EDA SUMMARY
+============================================================
+  Total tubes       : 371
+  Images            : 70
+  Avg tubes / image : 5.3
+
+  SUB-POPULATIONS
+    axis_aligned (bbox_rotation ~0)   :  159  (42.9%)
+    rotated_box  (bbox_rotation != 0) :  212  (57.1%)
+
+  angle_deg STATS
+    Min    : 0.0°
+    Max    : 359.4°
+    Mean   : 170.8°
+    Median : 157.2°
+    Std    : 108.9°
+
+  QUADRANT DISTRIBUTION
+    0-90 deg  :   128 tubes  (34.5%)
+    90-180 deg  :    73 tubes  (19.7%)
+    180-270 deg  :    71 tubes  (19.1%)
+    270-360 deg  :    99 tubes  (26.7%)
+
+  bbox_rotation STATS (rotated-box sub-pop only)
+    Min    : 3.9°
+    Max    : 358.8°
+    Mean   : 189.4°
+
+  IMPLICATION FOR ORIENTATION PIPELINE
+    Majority of tubes are axis-aligned -> PCA + tab detection applies directly.
+    Rotated-box tubes have a skewed crop; orient_pipeline.py
+    accounts for this via padded crop + contour-level PCA.
+============================================================

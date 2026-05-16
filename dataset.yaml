@@ -1,0 +1,10 @@
+# YOLOv8 Dataset Config -- Microcentrifuge Tube Detection
+path: C:\Users\Kanika Bansal\Downloads\Zeon_2\yolo_dataset
+
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 1
+names:
+  0: tube

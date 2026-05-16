@@ -1,0 +1,365 @@
+image,split,pred_cx,pred_cy,gt_angle,pred_angle,angle_err,confidence,status,sub_pop
+0dbbf327-color.png,TEST SET (held-out -- report these),478.94,104.65,61.4,82.98,21.58,medium,ok,rotated_box
+0dbbf327-color.png,TEST SET (held-out -- report these),428.16,219.93,77.8,120.44,42.64,medium,ok,rotated_box
+0dbbf327-color.png,TEST SET (held-out -- report these),361.64,157.92,57.4,126.92,69.52,high,ok,rotated_box
+0dbbf327-color.png,TEST SET (held-out -- report these),369.64,228.27,230.9,311.51,80.61,high,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),428.75,194.02,83.1,98.98,15.88,high,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),433.29,93.53,51.3,179.76,128.46,high,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),486.19,163.28,249.1,102.64,146.46,medium,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),371.28,189.79,295.7,244.09,51.61,high,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),490.85,94.29,289.8,231.01,58.79,high,ok,rotated_box
+0ff35cbe-color.png,TEST SET (held-out -- report these),374.17,123.63,123.7,9.7,114.0,medium,ok,rotated_box
+35f47be5-color.png,TEST SET (held-out -- report these),357.33,161.28,60.8,93.01,32.21,high,ok,rotated_box
+35f47be5-color.png,TEST SET (held-out -- report these),470.55,101.99,63.7,130.22,66.52,high,ok,rotated_box
+35f47be5-color.png,TEST SET (held-out -- report these),426.52,219.85,79.2,117.82,38.62,medium,ok,rotated_box
+35f47be5-color.png,TEST SET (held-out -- report these),412.26,113.65,217.3,140.68,76.62,high,ok,rotated_box
+4ba3108b-color.png,TEST SET (held-out -- report these),461.98,94.34,258.5,351.22,92.72,medium,ok,rotated_box
+4ba3108b-color.png,TEST SET (held-out -- report these),344.33,154.37,149.3,58.9,90.4,medium,ok,rotated_box
+4ba3108b-color.png,TEST SET (held-out -- report these),457.49,161.66,5.6,312.17,53.43,low,ok,rotated_box
+4ba3108b-color.png,TEST SET (held-out -- report these),405.06,92.06,80.8,112.81,32.01,medium,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),416.91,50.84,169.1,239.88,70.78,low,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),486.21,55.99,164.3,250.96,86.66,high,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),483.06,116.25,56.2,296.36,119.84,medium,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),477.79,174.35,353.5,296.1,57.4,high,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),410.04,169.97,78.5,20.65,57.85,medium,ok,rotated_box
+8c81f790-color.png,TEST SET (held-out -- report these),413.57,112.07,6.1,38.12,32.02,high,ok,rotated_box
+9909ef8a-color.png,TEST SET (held-out -- report these),345.85,158.29,70.5,95.26,24.76,high,ok,axis_aligned
+9909ef8a-color.png,TEST SET (held-out -- report these),458.75,160.53,69.9,323.49,106.41,medium,ok,axis_aligned
+9909ef8a-color.png,TEST SET (held-out -- report these),404.47,94.65,27.5,0.83,26.67,high,ok,rotated_box
+f05074cb-color.png,TEST SET (held-out -- report these),361.35,138.77,108.7,92.47,16.23,high,ok,axis_aligned
+f05074cb-color.png,TEST SET (held-out -- report these),429.26,193.02,199.0,335.69,136.69,high,ok,axis_aligned
+f05074cb-color.png,TEST SET (held-out -- report these),429.39,137.2,303.7,251.45,52.25,high,ok,axis_aligned
+f05074cb-color.png,TEST SET (held-out -- report these),428.49,79.6,183.4,247.38,63.98,low,ok,axis_aligned
+f05074cb-color.png,TEST SET (held-out -- report these),361.35,195.03,229.4,243.07,13.67,high,ok,axis_aligned
+f05074cb-color.png,TEST SET (held-out -- report these),360.18,81.55,295.1,258.49,36.61,high,ok,axis_aligned
+0bba039a-color.png,VALIDATION SET,461.05,185.6,84.0,94.54,10.54,low,ok,rotated_box
+0bba039a-color.png,VALIDATION SET,403.43,118.02,40.8,317.15,83.65,high,ok,rotated_box
+0bba039a-color.png,VALIDATION SET,347.0,183.31,357.6,171.51,173.91,medium,ok,rotated_box
+0bba039a-color.png,VALIDATION SET,348.09,83.23,129.8,104.46,25.34,medium,ok,rotated_box
+3dd1549b-color.png,VALIDATION SET,342.29,158.43,69.7,95.42,25.72,high,ok,axis_aligned
+3dd1549b-color.png,VALIDATION SET,402.17,95.8,107.9,2.5,105.4,high,ok,axis_aligned
+3dd1549b-color.png,VALIDATION SET,456.41,164.67,124.4,92.76,31.64,low,ok,axis_aligned
+4468b4a9-color.png,VALIDATION SET,341.92,166.07,87.3,84.31,2.99,medium,ok,rotated_box
+4468b4a9-color.png,VALIDATION SET,462.48,168.0,104.0,119.17,15.17,high,ok,rotated_box
+4468b4a9-color.png,VALIDATION SET,345.56,93.15,270.5,288.03,17.53,high,ok,rotated_box
+4468b4a9-color.png,VALIDATION SET,402.27,166.93,39.0,323.38,75.62,high,ok,rotated_box
+4468b4a9-color.png,VALIDATION SET,404.42,95.27,309.8,231.8,78.0,high,ok,rotated_box
+4468b4a9-color.png,VALIDATION SET,467.62,95.18,37.8,95.3,57.5,high,ok,rotated_box
+47649de1-color.png,VALIDATION SET,429.27,136.31,273.7,260.7,13.0,high,ok,axis_aligned
+47649de1-color.png,VALIDATION SET,361.13,138.0,85.1,92.26,7.16,high,ok,axis_aligned
+47649de1-color.png,VALIDATION SET,430.07,192.51,162.1,14.24,147.86,high,ok,axis_aligned
+47649de1-color.png,VALIDATION SET,363.31,194.15,186.9,256.3,69.4,medium,ok,axis_aligned
+47649de1-color.png,VALIDATION SET,428.85,79.05,162.1,286.27,124.17,medium,ok,axis_aligned
+47649de1-color.png,VALIDATION SET,360.7,81.02,323.8,199.02,124.78,high,ok,axis_aligned
+8f501e6b-color.png,VALIDATION SET,428.72,194.11,82.3,99.14,16.84,high,ok,rotated_box
+8f501e6b-color.png,VALIDATION SET,486.26,163.04,250.2,93.78,156.42,high,ok,rotated_box
+8f501e6b-color.png,VALIDATION SET,371.2,189.84,293.6,244.31,49.29,high,ok,rotated_box
+8f501e6b-color.png,VALIDATION SET,432.7,93.09,314.5,5.11,50.61,high,ok,rotated_box
+8f501e6b-color.png,VALIDATION SET,490.83,94.36,290.9,231.07,59.83,high,ok,rotated_box
+8f501e6b-color.png,VALIDATION SET,374.16,123.61,122.8,31.22,91.58,medium,ok,rotated_box
+b9fceb28-color.png,VALIDATION SET,362.11,158.12,58.4,121.18,62.78,high,ok,rotated_box
+b9fceb28-color.png,VALIDATION SET,479.31,104.53,61.6,120.82,59.22,high,ok,rotated_box
+b9fceb28-color.png,VALIDATION SET,428.6,220.78,79.1,12.67,66.43,high,ok,rotated_box
+b9fceb28-color.png,VALIDATION SET,370.22,228.23,227.7,311.33,83.63,high,ok,rotated_box
+b9fceb28-color.png,VALIDATION SET,420.06,112.82,216.3,142.31,73.99,high,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,433.19,70.21,333.7,46.99,73.29,high,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,364.16,66.83,55.7,127.23,71.53,high,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,465.99,131.64,12.7,78.49,65.79,medium,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,462.57,191.71,189.1,289.0,99.9,high,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,397.82,128.27,10.4,24.81,14.41,high,ok,rotated_box
+ca8fd5c6-color.png,VALIDATION SET,394.04,185.58,146.5,52.68,93.82,medium,ok,rotated_box
+043033e6-color.png,TRAIN SET (seen -- do not report),460.28,186.93,84.2,92.56,8.36,medium,ok,rotated_box
+043033e6-color.png,TRAIN SET (seen -- do not report),462.84,86.42,35.2,97.72,62.52,medium,ok,rotated_box
+043033e6-color.png,TRAIN SET (seen -- do not report),346.49,183.01,356.2,16.09,19.89,medium,ok,rotated_box
+043033e6-color.png,TRAIN SET (seen -- do not report),348.1,83.33,129.4,117.13,12.27,high,ok,rotated_box
+04f3656c-color.png,TRAIN SET (seen -- do not report),429.28,136.53,249.4,342.89,93.49,medium,ok,axis_aligned
+04f3656c-color.png,TRAIN SET (seen -- do not report),429.32,80.15,110.8,175.06,64.26,high,ok,axis_aligned
+04f3656c-color.png,TRAIN SET (seen -- do not report),361.77,137.13,64.8,97.17,32.37,high,ok,axis_aligned
+04f3656c-color.png,TRAIN SET (seen -- do not report),429.44,192.36,190.0,163.38,26.62,high,ok,axis_aligned
+04f3656c-color.png,TRAIN SET (seen -- do not report),362.94,193.36,216.2,236.87,20.67,medium,ok,axis_aligned
+04f3656c-color.png,TRAIN SET (seen -- do not report),360.77,81.13,323.8,294.86,28.94,high,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),360.96,137.68,75.2,97.25,22.05,medium,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),427.8,135.6,348.1,62.36,74.26,high,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),429.1,192.47,180.0,174.37,5.63,high,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),362.55,193.97,209.7,176.22,33.48,medium,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),427.53,79.5,225.4,172.99,52.41,high,ok,axis_aligned
+07865578-color.png,TRAIN SET (seen -- do not report),359.81,81.36,317.4,259.72,57.68,high,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),349.36,134.63,297.3,273.74,23.56,high,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),418.98,188.51,290.4,248.37,42.03,high,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),351.39,191.51,14.4,205.61,168.79,medium,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),416.8,130.6,340.9,62.07,81.17,high,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),414.19,74.97,16.6,356.99,19.61,high,ok,axis_aligned
+087dcfd7-color.png,TRAIN SET (seen -- do not report),348.71,77.03,197.0,285.06,88.06,medium,ok,axis_aligned
+0d94c8b4-color.png,TRAIN SET (seen -- do not report),488.47,117.14,82.9,101.64,18.74,high,ok,rotated_box
+0d94c8b4-color.png,TRAIN SET (seen -- do not report),429.8,77.61,149.3,211.12,61.82,high,ok,rotated_box
+0d94c8b4-color.png,TRAIN SET (seen -- do not report),393.21,187.94,168.1,218.33,50.23,high,ok,rotated_box
+0d94c8b4-color.png,TRAIN SET (seen -- do not report),515.8,190.84,157.2,202.77,45.57,high,ok,rotated_box
+0d94c8b4-color.png,TRAIN SET (seen -- do not report),456.13,153.23,317.9,17.64,59.74,high,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),342.13,166.16,86.5,88.63,2.13,medium,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),462.78,167.76,105.9,132.26,26.36,medium,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),466.99,95.99,84.8,76.68,8.12,high,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),404.13,95.47,307.8,232.28,75.52,high,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),345.03,92.87,3.5,294.59,68.91,high,ok,rotated_box
+11cc29f2-color.png,TRAIN SET (seen -- do not report),402.79,166.91,328.6,31.65,63.05,high,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),433.84,92.45,85.4,5.71,79.69,high,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),428.08,193.78,81.2,100.87,19.67,high,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),370.54,189.73,359.3,33.71,34.41,medium,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),374.84,122.68,186.0,158.15,27.85,medium,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),491.3,95.72,13.9,39.77,25.87,high,ok,rotated_box
+1b70d76b-color.png,TRAIN SET (seen -- do not report),485.85,164.43,312.2,34.26,82.06,medium,ok,rotated_box
+2659ffa5-color.png,TRAIN SET (seen -- do not report),346.35,202.89,263.3,247.2,16.1,medium,ok,axis_aligned
+2659ffa5-color.png,TRAIN SET (seen -- do not report),345.75,144.62,136.1,92.13,43.97,high,ok,axis_aligned
+2659ffa5-color.png,TRAIN SET (seen -- do not report),412.74,143.24,334.1,244.52,89.58,high,ok,axis_aligned
+2659ffa5-color.png,TRAIN SET (seen -- do not report),414.03,200.55,115.1,74.35,40.75,high,ok,axis_aligned
+2659ffa5-color.png,TRAIN SET (seen -- do not report),411.95,87.33,272.9,344.07,71.17,high,ok,axis_aligned
+2659ffa5-color.png,TRAIN SET (seen -- do not report),345.52,88.07,41.9,272.42,129.48,high,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),361.72,137.87,106.8,90.68,16.12,high,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),428.78,80.31,270.0,294.09,24.09,low,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),429.2,194.29,116.6,74.59,42.01,high,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),428.61,135.99,1.6,51.74,50.14,high,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),361.84,194.27,238.8,272.43,33.63,high,ok,axis_aligned
+26ec68e2-color.png,TRAIN SET (seen -- do not report),360.25,80.74,3.2,89.3,86.1,high,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),350.4,188.61,82.1,64.52,17.58,high,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),420.28,186.63,19.6,316.8,62.8,high,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),419.8,130.69,22.1,88.54,66.44,high,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),420.93,75.61,338.2,344.97,6.77,low,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),351.88,131.13,306.5,273.61,32.89,high,ok,axis_aligned
+291c88b4-color.png,TRAIN SET (seen -- do not report),352.35,74.65,231.8,275.76,43.96,high,ok,axis_aligned
+2be783c8-color.png,TRAIN SET (seen -- do not report),357.23,161.33,59.5,93.05,33.55,high,ok,rotated_box
+2be783c8-color.png,TRAIN SET (seen -- do not report),426.35,219.9,81.6,151.2,69.6,high,ok,rotated_box
+2be783c8-color.png,TRAIN SET (seen -- do not report),470.47,101.73,62.9,87.25,24.35,medium,ok,rotated_box
+2be783c8-color.png,TRAIN SET (seen -- do not report),366.78,231.68,231.9,309.68,77.78,high,ok,rotated_box
+2be783c8-color.png,TRAIN SET (seen -- do not report),412.24,113.74,215.6,160.61,54.99,high,ok,rotated_box
+2c073c5b-color.png,TRAIN SET (seen -- do not report),350.22,188.53,83.8,68.36,15.44,high,ok,axis_aligned
+2c073c5b-color.png,TRAIN SET (seen -- do not report),419.35,187.64,0.0,37.99,37.99,high,ok,axis_aligned
+2c073c5b-color.png,TRAIN SET (seen -- do not report),351.3,130.92,275.0,267.75,7.25,low,ok,axis_aligned
+2c073c5b-color.png,TRAIN SET (seen -- do not report),419.87,130.46,349.8,18.69,28.89,high,ok,axis_aligned
+2c073c5b-color.png,TRAIN SET (seen -- do not report),418.39,76.57,300.8,271.99,28.81,medium,ok,axis_aligned
+2c073c5b-color.png,TRAIN SET (seen -- do not report),351.76,75.75,271.6,268.55,3.05,low,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),351.06,187.85,53.0,133.28,80.28,medium,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),351.08,131.51,277.6,276.79,0.81,high,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),418.57,189.04,319.8,250.53,69.27,high,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),417.42,132.44,300.3,254.54,45.76,high,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),419.37,75.41,318.5,357.71,39.21,high,ok,axis_aligned
+42f1d5fe-color.png,TRAIN SET (seen -- do not report),351.35,75.72,270.0,301.32,31.32,low,ok,axis_aligned
+46374b36-color.png,TRAIN SET (seen -- do not report),393.34,192.7,178.5,342.65,164.15,high,ok,rotated_box
+46374b36-color.png,TRAIN SET (seen -- do not report),455.21,192.25,346.7,14.18,27.48,high,ok,rotated_box
+46374b36-color.png,TRAIN SET (seen -- do not report),517.56,118.14,274.1,266.14,7.96,high,ok,rotated_box
+46374b36-color.png,TRAIN SET (seen -- do not report),456.67,117.77,185.8,342.76,156.96,high,ok,rotated_box
+46374b36-color.png,TRAIN SET (seen -- do not report),516.2,192.34,51.0,128.38,77.38,high,ok,rotated_box
+46374b36-color.png,TRAIN SET (seen -- do not report),394.66,118.6,207.0,127.96,79.04,high,ok,rotated_box
+49e44369-color.png,TRAIN SET (seen -- do not report),430.14,192.53,69.6,113.44,43.84,high,ok,axis_aligned
+49e44369-color.png,TRAIN SET (seen -- do not report),430.6,136.34,58.0,79.92,21.92,high,ok,axis_aligned
+49e44369-color.png,TRAIN SET (seen -- do not report),361.97,137.03,320.4,271.84,48.56,medium,ok,axis_aligned
+49e44369-color.png,TRAIN SET (seen -- do not report),361.88,194.42,112.5,71.26,41.24,high,ok,axis_aligned
+49e44369-color.png,TRAIN SET (seen -- do not report),361.58,81.59,285.4,255.74,29.66,high,ok,axis_aligned
+49e44369-color.png,TRAIN SET (seen -- do not report),428.28,79.32,335.4,271.32,64.08,low,ok,rotated_box
+511d7008-color.png,TRAIN SET (seen -- do not report),356.77,161.41,61.5,93.41,31.91,high,ok,rotated_box
+511d7008-color.png,TRAIN SET (seen -- do not report),426.39,220.69,78.9,123.5,44.6,medium,ok,rotated_box
+511d7008-color.png,TRAIN SET (seen -- do not report),470.85,102.55,65.6,119.1,53.5,high,ok,rotated_box
+511d7008-color.png,TRAIN SET (seen -- do not report),366.93,231.83,229.4,309.59,80.19,high,ok,rotated_box
+5a8da514-color.png,TRAIN SET (seen -- do not report),430.23,193.38,122.3,72.73,49.57,high,ok,axis_aligned
+5a8da514-color.png,TRAIN SET (seen -- do not report),430.36,80.31,70.7,102.15,31.45,medium,ok,axis_aligned
+5a8da514-color.png,TRAIN SET (seen -- do not report),429.05,136.01,196.4,70.61,125.79,high,ok,axis_aligned
+5a8da514-color.png,TRAIN SET (seen -- do not report),363.15,193.59,198.2,307.06,108.86,medium,ok,axis_aligned
+5a8da514-color.png,TRAIN SET (seen -- do not report),361.28,137.01,0.6,312.24,48.36,medium,ok,axis_aligned
+5a8da514-color.png,TRAIN SET (seen -- do not report),360.67,82.02,247.3,316.48,69.18,low,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),351.47,187.75,54.1,71.39,17.29,low,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),351.33,131.29,278.3,264.95,13.35,low,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),419.07,188.88,325.4,249.72,75.68,high,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),418.64,131.92,301.3,252.88,48.42,high,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),418.34,76.24,298.2,188.1,110.1,medium,ok,axis_aligned
+5cacee7d-color.png,TRAIN SET (seen -- do not report),351.75,75.63,268.5,281.4,12.9,high,ok,axis_aligned
+5e255ec4-color.png,TRAIN SET (seen -- do not report),421.63,123.22,281.8,255.82,25.98,high,ok,rotated_box
+5e255ec4-color.png,TRAIN SET (seen -- do not report),495.19,120.82,86.2,86.21,0.01,high,ok,rotated_box
+5e255ec4-color.png,TRAIN SET (seen -- do not report),423.71,184.69,281.6,245.71,35.89,medium,ok,rotated_box
+5e255ec4-color.png,TRAIN SET (seen -- do not report),495.76,57.11,133.3,47.84,85.46,high,ok,rotated_box
+5e255ec4-color.png,TRAIN SET (seen -- do not report),496.44,182.44,218.2,301.55,83.35,high,ok,rotated_box
+5e255ec4-color.png,TRAIN SET (seen -- do not report),421.25,61.73,333.8,359.36,25.56,high,ok,rotated_box
+5f430915-color.png,TRAIN SET (seen -- do not report),420.52,191.51,105.5,72.75,32.75,high,ok,rotated_box
+5f430915-color.png,TRAIN SET (seen -- do not report),416.93,81.87,156.7,207.02,50.32,high,ok,rotated_box
+5f430915-color.png,TRAIN SET (seen -- do not report),481.26,116.13,17.1,336.48,40.62,high,ok,rotated_box
+5f430915-color.png,TRAIN SET (seen -- do not report),451.55,155.39,182.5,181.8,0.7,high,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),426.79,194.74,279.1,260.99,18.11,high,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),430.66,127.62,2.2,355.69,6.51,high,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),372.54,158.7,195.6,277.78,82.18,high,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),462.25,95.66,16.9,15.4,1.5,high,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),405.54,92.28,179.8,100.67,79.13,medium,ok,rotated_box
+60412b25-color.png,TRAIN SET (seen -- do not report),485.89,164.72,308.4,0.61,52.21,medium,ok,rotated_box
+63d46396-color.png,TRAIN SET (seen -- do not report),345.42,155.3,72.6,94.64,22.04,high,ok,axis_aligned
+63d46396-color.png,TRAIN SET (seen -- do not report),403.82,89.97,213.9,136.11,77.79,medium,ok,axis_aligned
+63d46396-color.png,TRAIN SET (seen -- do not report),459.85,158.14,123.1,91.52,31.58,medium,ok,axis_aligned
+646a9f06-color.png,TRAIN SET (seen -- do not report),368.65,130.57,86.8,94.61,7.81,high,ok,rotated_box
+646a9f06-color.png,TRAIN SET (seen -- do not report),491.53,128.18,23.3,327.77,55.53,medium,ok,rotated_box
+646a9f06-color.png,TRAIN SET (seen -- do not report),429.97,128.69,36.5,321.99,74.51,high,ok,rotated_box
+646a9f06-color.png,TRAIN SET (seen -- do not report),369.99,56.32,253.6,288.42,34.82,high,ok,rotated_box
+646a9f06-color.png,TRAIN SET (seen -- do not report),494.02,54.96,34.8,74.13,39.33,high,ok,rotated_box
+646a9f06-color.png,TRAIN SET (seen -- do not report),430.96,56.0,287.6,250.26,37.34,high,ok,rotated_box
+65e6752e-color.png,TRAIN SET (seen -- do not report),392.85,131.49,213.7,273.27,59.57,high,ok,rotated_box
+65e6752e-color.png,TRAIN SET (seen -- do not report),515.4,128.37,80.7,91.21,10.51,high,ok,rotated_box
+65e6752e-color.png,TRAIN SET (seen -- do not report),454.28,129.58,107.6,76.48,31.12,high,ok,rotated_box
+65e6752e-color.png,TRAIN SET (seen -- do not report),455.4,56.72,216.9,273.55,56.65,medium,ok,rotated_box
+65e6752e-color.png,TRAIN SET (seen -- do not report),393.91,58.33,204.1,156.78,47.32,low,ok,rotated_box
+6f323235-color.png,TRAIN SET (seen -- do not report),361.76,137.81,107.6,90.69,16.91,high,ok,axis_aligned
+6f323235-color.png,TRAIN SET (seen -- do not report),429.32,80.18,255.2,172.58,82.62,high,ok,axis_aligned
+6f323235-color.png,TRAIN SET (seen -- do not report),361.92,194.19,232.8,275.47,42.67,high,ok,axis_aligned
+6f323235-color.png,TRAIN SET (seen -- do not report),429.1,135.61,23.6,61.87,38.27,high,ok,axis_aligned
+6f323235-color.png,TRAIN SET (seen -- do not report),428.43,192.26,138.4,67.34,71.06,high,ok,axis_aligned
+6f323235-color.png,TRAIN SET (seen -- do not report),360.42,80.63,358.3,86.29,87.99,high,ok,axis_aligned
+71a6769b-color.png,TRAIN SET (seen -- do not report),419.16,186.96,114.3,63.4,50.9,high,ok,rotated_box
+71a6769b-color.png,TRAIN SET (seen -- do not report),516.78,77.23,57.0,139.58,82.58,high,ok,rotated_box
+71a6769b-color.png,TRAIN SET (seen -- do not report),451.93,150.14,148.6,211.74,63.14,high,ok,rotated_box
+71a6769b-color.png,TRAIN SET (seen -- do not report),483.36,115.34,307.7,229.62,78.08,high,ok,rotated_box
+71f023c4-color.png,TRAIN SET (seen -- do not report),349.71,134.45,259.7,269.91,10.21,high,ok,axis_aligned
+71f023c4-color.png,TRAIN SET (seen -- do not report),419.5,188.61,325.1,244.82,80.28,high,ok,axis_aligned
+71f023c4-color.png,TRAIN SET (seen -- do not report),352.11,190.43,29.4,82.88,53.48,high,ok,axis_aligned
+71f023c4-color.png,TRAIN SET (seen -- do not report),414.99,75.46,317.7,327.63,9.93,medium,ok,axis_aligned
+71f023c4-color.png,TRAIN SET (seen -- do not report),346.68,76.38,220.8,285.9,65.1,high,ok,axis_aligned
+71f023c4-color.png,TRAIN SET (seen -- do not report),417.76,130.86,334.2,28.93,54.73,high,ok,axis_aligned
+738b674b-color.png,TRAIN SET (seen -- do not report),408.93,189.42,117.3,59.82,57.48,high,ok,rotated_box
+738b674b-color.png,TRAIN SET (seen -- do not report),471.45,150.72,144.1,214.82,70.72,high,ok,rotated_box
+738b674b-color.png,TRAIN SET (seen -- do not report),378.66,80.16,359.4,359.28,0.12,high,ok,rotated_box
+7e28f0bc-color.png,TRAIN SET (seen -- do not report),403.67,118.39,53.9,128.68,74.78,high,ok,rotated_box
+7e28f0bc-color.png,TRAIN SET (seen -- do not report),346.11,145.61,351.3,29.51,38.21,medium,ok,rotated_box
+7e28f0bc-color.png,TRAIN SET (seen -- do not report),378.37,83.1,32.8,104.38,71.58,medium,ok,rotated_box
+7e28f0bc-color.png,TRAIN SET (seen -- do not report),459.16,156.17,139.4,272.78,133.38,high,ok,rotated_box
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),429.8,193.33,121.8,66.25,55.55,high,ok,axis_aligned
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),430.39,80.16,62.5,106.55,44.05,medium,ok,axis_aligned
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),362.58,193.37,160.1,242.04,81.94,medium,ok,axis_aligned
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),361.85,137.52,320.8,271.82,48.98,medium,ok,axis_aligned
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),429.79,136.21,127.8,58.32,69.48,high,ok,axis_aligned
+7eb1d29b-color.png,TRAIN SET (seen -- do not report),360.34,80.9,225.5,278.16,52.66,high,ok,axis_aligned
+84a0f573-color.png,TRAIN SET (seen -- do not report),397.28,113.12,35.0,141.81,106.81,high,ok,rotated_box
+84a0f573-color.png,TRAIN SET (seen -- do not report),454.77,188.81,326.5,11.64,45.14,high,ok,rotated_box
+84a0f573-color.png,TRAIN SET (seen -- do not report),518.32,115.34,243.2,156.15,87.05,high,ok,rotated_box
+84a0f573-color.png,TRAIN SET (seen -- do not report),392.99,188.35,178.9,224.57,45.67,high,ok,rotated_box
+84a0f573-color.png,TRAIN SET (seen -- do not report),516.49,190.55,156.4,202.23,45.83,high,ok,rotated_box
+84a0f573-color.png,TRAIN SET (seen -- do not report),457.66,115.9,24.0,334.19,49.81,high,ok,rotated_box
+95807991-color.png,TRAIN SET (seen -- do not report),345.78,158.31,72.5,95.62,23.12,high,ok,axis_aligned
+95807991-color.png,TRAIN SET (seen -- do not report),459.25,160.37,70.1,354.35,75.75,medium,ok,axis_aligned
+95807991-color.png,TRAIN SET (seen -- do not report),402.92,161.82,130.5,47.9,82.6,high,ok,rotated_box
+95807991-color.png,TRAIN SET (seen -- do not report),405.57,94.89,341.9,2.75,20.85,high,ok,rotated_box
+9a580d48-color.png,TRAIN SET (seen -- do not report),487.46,118.8,78.6,102.65,24.05,high,ok,rotated_box
+9a580d48-color.png,TRAIN SET (seen -- do not report),430.04,77.03,149.6,212.58,62.98,high,ok,rotated_box
+9a580d48-color.png,TRAIN SET (seen -- do not report),454.03,153.14,318.7,44.5,85.8,high,ok,rotated_box
+a12a596c-color.png,TRAIN SET (seen -- do not report),361.57,194.32,84.2,62.72,21.48,high,ok,axis_aligned
+a12a596c-color.png,TRAIN SET (seen -- do not report),430.68,191.43,23.8,321.54,62.26,high,ok,axis_aligned
+a12a596c-color.png,TRAIN SET (seen -- do not report),361.51,138.99,309.4,271.27,38.13,high,ok,axis_aligned
+a12a596c-color.png,TRAIN SET (seen -- do not report),428.51,135.18,25.7,331.79,53.91,high,ok,axis_aligned
+a12a596c-color.png,TRAIN SET (seen -- do not report),426.2,78.43,304.6,356.15,51.55,high,ok,axis_aligned
+a12a596c-color.png,TRAIN SET (seen -- do not report),359.52,81.2,244.2,271.99,27.79,high,ok,axis_aligned
+a2e293ac-color.png,TRAIN SET (seen -- do not report),361.68,157.84,58.3,127.04,68.74,high,ok,rotated_box
+a2e293ac-color.png,TRAIN SET (seen -- do not report),370.0,228.16,227.5,180.2,47.3,high,ok,rotated_box
+a2e293ac-color.png,TRAIN SET (seen -- do not report),428.34,219.75,76.7,113.61,36.91,medium,ok,rotated_box
+a2e293ac-color.png,TRAIN SET (seen -- do not report),479.14,104.44,58.1,105.99,47.89,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),469.04,149.88,104.5,76.68,27.82,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),439.18,74.68,95.7,85.76,9.94,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),439.32,186.3,282.2,255.07,27.13,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),377.14,187.23,292.4,262.73,29.67,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),502.29,70.18,314.7,225.01,89.69,high,ok,rotated_box
+a67a8b64-color.png,TRAIN SET (seen -- do not report),378.69,76.08,133.2,48.63,84.57,high,ok,rotated_box
+a6f2e215-color.png,TRAIN SET (seen -- do not report),428.68,193.5,94.8,180.51,85.71,high,ok,axis_aligned
+a6f2e215-color.png,TRAIN SET (seen -- do not report),428.45,135.55,90.0,80.88,9.12,high,ok,axis_aligned
+a6f2e215-color.png,TRAIN SET (seen -- do not report),361.54,194.81,129.0,68.2,60.8,low,ok,axis_aligned
+a6f2e215-color.png,TRAIN SET (seen -- do not report),361.2,137.58,321.8,268.88,52.92,medium,ok,axis_aligned
+a6f2e215-color.png,TRAIN SET (seen -- do not report),428.86,80.63,17.5,357.43,20.07,high,ok,axis_aligned
+a6f2e215-color.png,TRAIN SET (seen -- do not report),359.79,81.0,246.2,256.54,10.34,high,ok,axis_aligned
+a9e60257-color.png,TRAIN SET (seen -- do not report),379.54,83.96,73.1,1.12,71.98,high,ok,rotated_box
+a9e60257-color.png,TRAIN SET (seen -- do not report),404.79,117.99,14.6,344.43,30.17,high,ok,rotated_box
+a9e60257-color.png,TRAIN SET (seen -- do not report),346.6,146.24,352.1,89.91,97.81,high,ok,rotated_box
+a9e60257-color.png,TRAIN SET (seen -- do not report),459.28,155.54,141.3,184.17,42.87,medium,ok,rotated_box
+ab3cd640-color.png,TRAIN SET (seen -- do not report),489.27,97.65,270.6,233.73,36.87,high,ok,rotated_box
+ab3cd640-color.png,TRAIN SET (seen -- do not report),373.68,160.16,281.0,258.45,22.55,high,ok,rotated_box
+ab3cd640-color.png,TRAIN SET (seen -- do not report),405.64,93.89,182.4,181.31,1.09,high,ok,rotated_box
+ab3cd640-color.png,TRAIN SET (seen -- do not report),486.47,164.65,142.3,91.7,50.6,high,ok,rotated_box
+bbd88e30-color.png,TRAIN SET (seen -- do not report),430.59,192.08,70.3,112.6,42.3,high,ok,axis_aligned
+bbd88e30-color.png,TRAIN SET (seen -- do not report),362.14,194.3,87.4,60.47,26.93,high,ok,axis_aligned
+bbd88e30-color.png,TRAIN SET (seen -- do not report),429.57,135.53,57.9,114.89,56.99,high,ok,axis_aligned
+bbd88e30-color.png,TRAIN SET (seen -- do not report),361.43,137.5,324.8,287.15,37.65,medium,ok,axis_aligned
+bbd88e30-color.png,TRAIN SET (seen -- do not report),426.45,78.88,292.8,353.4,60.6,high,ok,axis_aligned
+bbd88e30-color.png,TRAIN SET (seen -- do not report),359.92,81.73,259.5,265.09,5.59,high,ok,axis_aligned
+c63095ae-color.png,TRAIN SET (seen -- do not report),484.96,56.3,79.2,105.8,26.6,high,ok,rotated_box
+c63095ae-color.png,TRAIN SET (seen -- do not report),418.29,51.74,47.3,8.08,39.22,high,ok,rotated_box
+c63095ae-color.png,TRAIN SET (seen -- do not report),478.03,174.61,190.4,279.51,89.11,high,ok,rotated_box
+c63095ae-color.png,TRAIN SET (seen -- do not report),481.72,115.63,13.2,91.95,78.75,medium,ok,rotated_box
+c63095ae-color.png,TRAIN SET (seen -- do not report),414.13,111.65,9.0,35.19,26.19,high,ok,rotated_box
+c63095ae-color.png,TRAIN SET (seen -- do not report),409.26,168.59,145.3,173.86,28.56,medium,ok,rotated_box
+cc926018-color.png,TRAIN SET (seen -- do not report),461.49,95.35,261.1,347.81,86.71,medium,ok,rotated_box
+cc926018-color.png,TRAIN SET (seen -- do not report),342.4,189.32,165.6,9.02,156.58,medium,ok,rotated_box
+cc926018-color.png,TRAIN SET (seen -- do not report),454.13,195.29,342.4,273.16,69.24,medium,ok,rotated_box
+cc926018-color.png,TRAIN SET (seen -- do not report),348.4,89.15,126.7,101.34,25.36,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),477.71,174.58,249.7,293.78,44.08,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),416.84,50.84,169.0,205.73,36.73,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),486.24,56.16,164.7,220.34,55.64,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),410.17,170.04,78.7,18.76,59.94,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),486.93,114.56,10.0,302.07,67.93,high,ok,rotated_box
+cf205ea6-color.png,TRAIN SET (seen -- do not report),412.67,111.87,278.6,328.18,49.58,medium,ok,rotated_box
+d38ea15e-color.png,TRAIN SET (seen -- do not report),361.79,194.21,86.7,61.61,25.09,high,ok,axis_aligned
+d38ea15e-color.png,TRAIN SET (seen -- do not report),431.05,191.38,26.7,334.91,51.79,high,ok,axis_aligned
+d38ea15e-color.png,TRAIN SET (seen -- do not report),427.14,79.29,261.8,278.74,16.94,medium,ok,axis_aligned
+d38ea15e-color.png,TRAIN SET (seen -- do not report),429.85,135.83,58.1,123.12,65.02,high,ok,axis_aligned
+d38ea15e-color.png,TRAIN SET (seen -- do not report),361.77,138.88,310.7,271.67,39.03,high,ok,axis_aligned
+d38ea15e-color.png,TRAIN SET (seen -- do not report),360.18,82.1,246.2,280.98,34.78,high,ok,axis_aligned
+d8d102e4-color.png,TRAIN SET (seen -- do not report),394.22,189.37,253.0,205.54,47.46,high,ok,rotated_box
+d8d102e4-color.png,TRAIN SET (seen -- do not report),455.65,190.13,24.9,331.36,53.54,high,ok,rotated_box
+d8d102e4-color.png,TRAIN SET (seen -- do not report),515.85,192.24,103.0,75.5,27.5,high,ok,rotated_box
+d8d102e4-color.png,TRAIN SET (seen -- do not report),395.98,116.57,138.2,50.82,87.38,high,ok,rotated_box
+d8d102e4-color.png,TRAIN SET (seen -- do not report),458.91,116.48,140.9,220.26,79.36,high,ok,rotated_box
+d8d102e4-color.png,TRAIN SET (seen -- do not report),519.46,118.55,309.9,2.29,52.39,high,ok,rotated_box
+d96bca7a-color.png,TRAIN SET (seen -- do not report),364.36,66.76,53.8,127.35,73.55,high,ok,rotated_box
+d96bca7a-color.png,TRAIN SET (seen -- do not report),433.12,70.18,331.3,48.55,77.25,high,ok,rotated_box
+d96bca7a-color.png,TRAIN SET (seen -- do not report),465.89,131.66,12.1,71.2,59.1,medium,ok,rotated_box
+d96bca7a-color.png,TRAIN SET (seen -- do not report),462.62,191.62,189.3,278.99,89.69,low,ok,rotated_box
+dd60aa44-color.png,TRAIN SET (seen -- do not report),429.88,193.88,115.8,74.03,41.77,high,ok,axis_aligned
+dd60aa44-color.png,TRAIN SET (seen -- do not report),429.17,135.94,328.5,244.99,83.51,high,ok,axis_aligned
+dd60aa44-color.png,TRAIN SET (seen -- do not report),362.34,194.74,260.8,240.2,20.6,high,ok,axis_aligned
+dd60aa44-color.png,TRAIN SET (seen -- do not report),362.14,137.11,139.8,91.78,48.02,high,ok,axis_aligned
+dd60aa44-color.png,TRAIN SET (seen -- do not report),428.33,79.93,284.4,273.56,10.84,medium,ok,axis_aligned
+dd60aa44-color.png,TRAIN SET (seen -- do not report),361.66,80.54,41.5,91.06,49.56,high,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),430.09,192.61,69.0,113.51,44.51,high,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),429.4,135.91,85.2,81.39,3.81,high,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),361.59,193.93,103.9,66.0,37.9,high,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),361.91,137.06,322.6,269.72,52.88,medium,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),361.51,81.77,284.1,255.99,28.11,high,ok,axis_aligned
+e2ad11c8-color.png,TRAIN SET (seen -- do not report),428.03,79.26,339.7,277.64,62.06,medium,ok,axis_aligned
+e4c28046-color.png,TRAIN SET (seen -- do not report),346.49,147.07,351.8,70.81,79.01,medium,ok,rotated_box
+e4c28046-color.png,TRAIN SET (seen -- do not report),378.88,84.37,72.5,112.92,40.42,medium,ok,rotated_box
+e4c28046-color.png,TRAIN SET (seen -- do not report),464.82,82.48,0.6,14.87,14.27,medium,ok,rotated_box
+e4c28046-color.png,TRAIN SET (seen -- do not report),459.95,154.77,140.0,189.21,49.21,medium,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),462.53,45.45,167.4,91.66,75.74,medium,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),389.85,170.34,288.3,289.31,1.01,medium,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),459.69,170.87,302.1,293.06,9.04,high,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),390.88,45.17,2.3,333.3,29.0,high,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),461.88,108.53,201.9,118.86,83.04,medium,ok,rotated_box
+e613dbf0-color.png,TRAIN SET (seen -- do not report),389.4,108.93,305.9,254.5,51.4,high,ok,rotated_box
+e8063e46-color.png,TRAIN SET (seen -- do not report),429.39,193.25,96.5,176.54,80.04,high,ok,axis_aligned
+e8063e46-color.png,TRAIN SET (seen -- do not report),430.12,80.15,59.9,106.31,46.41,medium,ok,axis_aligned
+e8063e46-color.png,TRAIN SET (seen -- do not report),429.1,136.15,163.2,47.75,115.45,high,ok,axis_aligned
+e8063e46-color.png,TRAIN SET (seen -- do not report),360.59,136.55,350.4,294.22,56.18,medium,ok,axis_aligned
+e8063e46-color.png,TRAIN SET (seen -- do not report),363.34,194.36,185.0,224.29,39.29,low,ok,axis_aligned
+e8063e46-color.png,TRAIN SET (seen -- do not report),360.33,80.47,226.3,274.48,48.18,high,ok,axis_aligned
+ec2eb8df-color.png,TRAIN SET (seen -- do not report),404.78,94.21,53.9,181.18,127.28,high,ok,rotated_box
+ec2eb8df-color.png,TRAIN SET (seen -- do not report),372.17,159.08,331.8,298.36,33.44,medium,ok,rotated_box
+ec2eb8df-color.png,TRAIN SET (seen -- do not report),486.42,163.91,48.5,94.2,45.7,high,ok,rotated_box
+ed54ad54-color.png,TRAIN SET (seen -- do not report),349.64,134.32,298.7,272.24,26.46,high,ok,axis_aligned
+ed54ad54-color.png,TRAIN SET (seen -- do not report),419.05,188.6,293.4,253.34,40.06,high,ok,axis_aligned
+ed54ad54-color.png,TRAIN SET (seen -- do not report),352.13,190.45,32.7,239.8,152.9,medium,ok,axis_aligned
+ed54ad54-color.png,TRAIN SET (seen -- do not report),346.59,76.43,224.0,279.54,55.54,high,ok,axis_aligned
+ed54ad54-color.png,TRAIN SET (seen -- do not report),417.8,130.89,334.1,65.43,91.33,high,ok,axis_aligned
+ed54ad54-color.png,TRAIN SET (seen -- do not report),414.88,75.6,2.3,357.03,5.27,high,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),429.74,137.34,229.4,253.71,24.31,high,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),430.33,79.2,89.4,162.51,73.11,high,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),361.81,194.42,233.6,242.9,9.3,high,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),362.49,136.51,33.2,311.82,81.38,medium,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),429.13,192.5,151.6,67.38,84.22,high,ok,axis_aligned
+f789f7cb-color.png,TRAIN SET (seen -- do not report),360.64,81.79,276.0,284.67,8.67,high,ok,axis_aligned
+f8618ac0-color.png,TRAIN SET (seen -- do not report),468.53,150.39,100.2,77.63,22.57,high,ok,rotated_box
+f8618ac0-color.png,TRAIN SET (seen -- do not report),378.12,77.03,54.1,126.23,72.13,high,ok,rotated_box
+f8618ac0-color.png,TRAIN SET (seen -- do not report),438.96,75.8,144.1,215.62,71.52,high,ok,rotated_box
+f8618ac0-color.png,TRAIN SET (seen -- do not report),377.26,186.65,27.6,354.81,32.79,high,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),342.51,166.9,87.5,74.33,13.17,medium,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),406.34,56.95,355.2,180.9,174.3,high,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),463.41,166.65,106.4,132.69,26.29,medium,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),402.75,166.56,37.9,321.83,76.07,high,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),344.33,57.96,246.8,325.01,78.21,low,ok,rotated_box
+fc1715f8-color.png,TRAIN SET (seen -- do not report),467.4,56.57,39.2,92.78,53.58,medium,ok,rotated_box

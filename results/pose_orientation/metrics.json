@@ -1,0 +1,68 @@
+{
+  "NOTE": "YOLOv8n-Pose model. Use test_set for reporting.",
+  "model": "YOLOv8n-Pose",
+  "test_set": {
+    "split": "TEST SET (held-out -- report these)",
+    "n_images": 7,
+    "n_matched": 35,
+    "mean_err_deg": 14.88,
+    "median_err_deg": 10.15,
+    "std_err_deg": 12.84,
+    "pct_within_10": 48.6,
+    "pct_within_20": 74.3,
+    "pct_within_30": 85.7,
+    "pct_within_45": 100.0,
+    "max_err_deg": 44.26
+  },
+  "validation_set": {
+    "split": "VALIDATION SET",
+    "n_images": 7,
+    "n_matched": 36,
+    "mean_err_deg": 14.72,
+    "median_err_deg": 12.95,
+    "std_err_deg": 12.71,
+    "pct_within_10": 47.2,
+    "pct_within_20": 75.0,
+    "pct_within_30": 83.3,
+    "pct_within_45": 97.2,
+    "max_err_deg": 54.06
+  },
+  "train_set": {
+    "split": "TRAIN SET (seen -- do not report)",
+    "n_images": 56,
+    "n_matched": 300,
+    "mean_err_deg": 16.13,
+    "median_err_deg": 12.06,
+    "std_err_deg": 15.27,
+    "pct_within_10": 43.0,
+    "pct_within_20": 71.7,
+    "pct_within_30": 84.3,
+    "pct_within_45": 94.7,
+    "max_err_deg": 122.0
+  },
+  "all_70_images": {
+    "split": "ALL 70 IMAGES",
+    "n_images": 70,
+    "n_matched": 371,
+    "mean_err_deg": 15.88,
+    "median_err_deg": 12.03,
+    "std_err_deg": 14.84,
+    "pct_within_10": 43.9,
+    "pct_within_20": 72.2,
+    "pct_within_30": 84.4,
+    "pct_within_45": 95.4,
+    "max_err_deg": 122.0
+  },
+  "sub_pop_breakdown_test": {
+    "axis_aligned": {
+      "n": 8,
+      "mean_err_deg": 20.75,
+      "pct_within_20": 50.0
+    },
+    "rotated_box": {
+      "n": 27,
+      "mean_err_deg": 13.14,
+      "pct_within_20": 81.5
+    }
+  }
+}
